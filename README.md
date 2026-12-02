@@ -1,7 +1,7 @@
 # Susannes personlige portefølje
 
 ## Nettside
-Publisert nettside: Legg inn GitHub Pages-lenken her når prosjektet publiseres.
+Publisert nettside: https://e-sussjo1-afk.github.io/susanne-portfolio/prosjekter/index.html
 
 ## Innhold
 - `index.html` – forside
